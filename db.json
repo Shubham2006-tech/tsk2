@@ -1,0 +1,30 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "authorId": 100,
+      "authorName": "Alice",
+      "content": "Welcome to SocialDash! This is a seeded post.",
+      "createdAt": "2025-11-19T10:00:00.000Z",
+      "likes": 3
+    },
+    {
+      "id": 2,
+      "authorId": 101,
+      "authorName": "Bob",
+      "content": "Hello world \u2014 building cool stuff with React.",
+      "createdAt": "2025-11-18T15:00:00.000Z",
+      "likes": 5
+    }
+  ],
+  "users": [
+    {
+      "id": 100,
+      "name": "Alice"
+    },
+    {
+      "id": 101,
+      "name": "Bob"
+    }
+  ]
+}

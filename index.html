@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Social Media Dashboard</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+
+    <!-- SEO -->
+    <meta name="description" content="A modern Social Media Dashboard built using React, Redux Toolkit, Tailwind CSS, and JSON Server." />
+    <meta name="keywords" content="React, Social Media, Dashboard, Redux Toolkit, Tailwind CSS, JSON Server, Vite" />
+    <meta name="author" content="Your Name" />
+
+    <!-- Open Graph (Social Sharing Preview) -->
+    <meta property="og:title" content="Social Media Dashboard" />
+    <meta property="og:description" content="A full-featured Social Media Dashboard built using React and modern frontend technologies." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/preview.png" />
+    <meta property="og:url" content="/" />
+
+    <!-- Theme color for mobile browsers -->
+    <meta name="theme-color" content="#2563eb" />
+
+    <style>
+      /* Loading Screen */
+      .loader-wrapper {
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #f3f4f6;
+      }
+      .loader {
+        border: 6px solid #ddd;
+        border-top: 6px solid #2563eb;
+        border-radius: 50%;
+        width: 48px;
+        height: 48px;
+        animation: spin 1s linear infinite;
+      }
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- React root + pre-render loading view -->
+    <div id="root">
+      <div class="loader-wrapper">
+        <div class="loader"></div>
+      </div>
+    </div>
+
+    <!-- React/Vite entry file -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
